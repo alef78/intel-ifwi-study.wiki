@@ -19,3 +19,5 @@ Xor sum of previous 8 fields of uph header
 1. Original Ramos i9 version. F9.db
 2. Flipkart xt901 kitkat 4.4 version f9.ee
 3. Teclast p90 (h3u6) version f9.db (different from 1)
+This repository mentions IFWI_vF9.DB_CRAK_DEV.bin
+https://github.com/huashuolee/tools/blob/c9cea4f03b6b5af5ee22452e076d6eb7a65c5d8b/RAMOSI9S-mkota-config.txt
